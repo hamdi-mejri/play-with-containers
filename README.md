@@ -154,9 +154,8 @@ docker compose down -v
 ## 🐳 Docker Compose Configuration
 
 Le projet repose sur une architecture microservices orchestrée avec Docker Compose.  
-Clique ci-dessous pour afficher le contenu du fichier `docker-compose.yml` :
 
-<details>
+
 
 
 ```yaml
@@ -304,8 +303,8 @@ volumes:
   inventory-database:
   billing-database:
   api-gateway-app:
-'''
-</details>
+
+
 ---
 
 ## 💡 Guide d'utilisation
