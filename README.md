@@ -157,7 +157,7 @@ Le projet repose sur une architecture microservices orchestrée avec Docker Comp
 Clique ci-dessous pour afficher le contenu du fichier `docker-compose.yml` :
 
 <details>
-<summary>📄 Voir le fichier docker-compose.yml</summary>
+
 
 ```yaml
 services:
