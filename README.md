@@ -153,10 +153,11 @@ docker compose down -v
 ```
 ## 🐳 Docker Compose Configuration
 
-Voici le fichier `docker-compose.yml` utilisé pour lancer tous les services de l’architecture microservices :
+Le projet repose sur une architecture microservices orchestrée avec Docker Compose.  
+Clique ci-dessous pour afficher le contenu du fichier `docker-compose.yml` :
 
 <details>
-<summary>Clique ici pour afficher le contenu</summary>
+<summary>📄 Voir le fichier docker-compose.yml</summary>
 
 ```yaml
 services:
@@ -304,6 +305,7 @@ volumes:
   billing-database:
   api-gateway-app:
 
+</details>
 ---
 
 ## 💡 Guide d'utilisation
